@@ -1,6 +1,6 @@
 ### Hi, I'm Danial 👋
 
-Computer Engineering student at the **University of Kurdistan** and **full-stack developer** on my way to becoming an **AI Engineer**.
+Computer Engineering student at the **University of Kurdistan** and **full-stack developer** **AI Engineer**.
 
 - 🔭 Building: [Persian FAQ Bot](https://github.com/danialfatemi/persian-faq-bot), a retrieval-based support assistant for Persian text
 - 🌱 Learning: Python for ML, LLM APIs, RAG and AI agents
