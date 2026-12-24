@@ -6,6 +6,6 @@ Computer Engineering student at the **University of Kurdistan** and **full-stack
 - 🌱 Learning: Python for ML, LLM APIs, RAG and AI agents
 - 💼 Co-founder & developer at Konkur Sharifi Academy (EdTech) and AmooZanjirbaf (e-commerce)
 - 👨‍🏫 Web programming instructor (Toplearn)
-- 📫 danialfatemi3@gmail.com · [LinkedIn](https://www.linkedin.com/in/danial-fatemi-3b1423451) · [danialfatemi.ir](https://www.danialfatemi.ir)
+- 📫 danialfatemi3@gmail.com · [LinkedIn](https://www.linkedin.com/in/danyal-fatemi-3b1423451) · [danialfatemi.ir](https://www.danialfatemi.ir)
 
 **Tech:** PHP · Laravel · Python · JavaScript · React · React Native · MySQL · scikit-learn · Git · Docker
